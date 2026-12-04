@@ -1,0 +1,23 @@
+{
+  "pooled_same_vs_cross_lineage_p": 1.7305851474999898e-05,
+  "coph": 0.912617932310235,
+  "transport_vs_lineagetree_corr": 0.27491816083591414,
+  "within_objective_same_vs_cross_lineage": {
+    "self-supervised": {
+      "same_lineage_mean_tau": 0.6835,
+      "n_same": 8,
+      "cross_lineage_mean_tau": 0.178,
+      "n_cross": 20,
+      "mannwhitney_p_greater": 1.286957808696939e-06
+    },
+    "supervised": {
+      "same_lineage_mean_tau": 0.7145,
+      "n_same": 3,
+      "cross_lineage_mean_tau": 0.6207,
+      "n_cross": 33,
+      "mannwhitney_p_greater": 0.09399953734936184
+    }
+  },
+  "pooled_same_lineage_mean_tau": 0.715,
+  "pooled_cross_lineage_mean_tau": 0.4537
+}

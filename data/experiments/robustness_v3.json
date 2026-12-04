@@ -1,0 +1,1827 @@
+{
+ "stl10": {
+  "n": 28,
+  "agree": 24,
+  "spearman_tau": 0.947,
+  "pairs": [
+   {
+    "pair": "clip_vitl14 <-> dinov2_vitb14",
+    "tau_sim_stl10": 0.5182,
+    "tau_sim_cifar": 0.4792,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> resnet50",
+    "tau_sim_stl10": 0.537,
+    "tau_sim_cifar": 0.365,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> vit_base_patch16_224",
+    "tau_sim_stl10": 0.6171,
+    "tau_sim_cifar": 0.5214,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> dinov2_vitb14",
+    "tau_sim_stl10": 0.633,
+    "tau_sim_cifar": 0.6324,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.0829,
+    "tau_sim_cifar": 0.0442,
+    "regime_stl10": "Divergent",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> dinov2_vitb14",
+    "tau_sim_stl10": 0.2487,
+    "tau_sim_cifar": 0.1208,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> mixer_b16_224",
+    "tau_sim_stl10": 0.4877,
+    "tau_sim_cifar": 0.3376,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "clip_vitl14 <-> resnet50",
+    "tau_sim_stl10": 0.6074,
+    "tau_sim_cifar": 0.5166,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> vit_base_patch16_224",
+    "tau_sim_stl10": 0.6203,
+    "tau_sim_cifar": 0.5887,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> convnext_base",
+    "tau_sim_stl10": 0.6471,
+    "tau_sim_cifar": 0.6293,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.1587,
+    "tau_sim_cifar": 0.0755,
+    "regime_stl10": "Divergent",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> clip_vitl14",
+    "tau_sim_stl10": 0.3728,
+    "tau_sim_cifar": 0.2251,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> mixer_b16_224",
+    "tau_sim_stl10": 0.4383,
+    "tau_sim_cifar": 0.44,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "resnet50 <-> vit_base_patch16_224",
+    "tau_sim_stl10": 0.7088,
+    "tau_sim_cifar": 0.6234,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> resnet50",
+    "tau_sim_stl10": 0.7494,
+    "tau_sim_cifar": 0.5559,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "resnet50 <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.1541,
+    "tau_sim_cifar": 0.109,
+    "regime_stl10": "Divergent",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> resnet50",
+    "tau_sim_stl10": 0.4342,
+    "tau_sim_cifar": 0.364,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "mixer_b16_224 <-> resnet50",
+    "tau_sim_stl10": 0.588,
+    "tau_sim_cifar": 0.5862,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> vit_base_patch16_224",
+    "tau_sim_stl10": 0.7594,
+    "tau_sim_cifar": 0.77,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "vit_base_patch16_224 <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.1107,
+    "tau_sim_cifar": 0.0826,
+    "regime_stl10": "Divergent",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> vit_base_patch16_224",
+    "tau_sim_stl10": 0.3701,
+    "tau_sim_cifar": 0.2646,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_base_patch16_224",
+    "tau_sim_stl10": 0.5978,
+    "tau_sim_cifar": 0.6312,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.1011,
+    "tau_sim_cifar": 0.0633,
+    "regime_stl10": "Divergent",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> convnext_base",
+    "tau_sim_stl10": 0.3799,
+    "tau_sim_cifar": 0.2322,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "convnext_base <-> mixer_b16_224",
+    "tau_sim_stl10": 0.5601,
+    "tau_sim_cifar": 0.5973,
+    "regime_stl10": "Convergent",
+    "regime_cifar": "Convergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.159,
+    "tau_sim_cifar": 0.149,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_base_patch16_224.mae",
+    "tau_sim_stl10": 0.1305,
+    "tau_sim_cifar": 0.0958,
+    "regime_stl10": "Divergent",
+    "regime_cifar": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> mixer_b16_224",
+    "tau_sim_stl10": 0.3188,
+    "tau_sim_cifar": 0.2706,
+    "regime_stl10": "Local-Only",
+    "regime_cifar": "Local-Only"
+   }
+  ]
+ },
+ "n2000": {
+  "n": 190,
+  "agree": 136,
+  "spearman_tau": 0.926,
+  "pairs": [
+   {
+    "pair": "beit_base_patch16_224 <-> beit_large_patch16_224",
+    "s_local": 0.272,
+    "tau_sim": 0.6205,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> clip_vitb16",
+    "s_local": 0.0531,
+    "tau_sim": 0.1607,
+    "regime": "Local-Only",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> clip_vitb32",
+    "s_local": 0.0571,
+    "tau_sim": 0.1925,
+    "regime": "Local-Only",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> clip_vitl14",
+    "s_local": 0.0485,
+    "tau_sim": 0.0959,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> convnext_base",
+    "s_local": 0.0564,
+    "tau_sim": 0.114,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> convnext_large",
+    "s_local": 0.0571,
+    "tau_sim": 0.0576,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> dinov2_vitb14",
+    "s_local": 0.0515,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> dinov2_vitg14",
+    "s_local": 0.0443,
+    "tau_sim": 0.0,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> dinov2_vitl14",
+    "s_local": 0.0456,
+    "tau_sim": 0.0,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> dinov2_vits14",
+    "s_local": 0.0588,
+    "tau_sim": 0.0899,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> efficientnet_b0",
+    "s_local": 0.0679,
+    "tau_sim": 0.2215,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> mixer_b16_224",
+    "s_local": 0.0704,
+    "tau_sim": 0.1359,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> resnet101",
+    "s_local": 0.0674,
+    "tau_sim": 0.14,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> resnet50",
+    "s_local": 0.0733,
+    "tau_sim": 0.2731,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> swin_base_patch4_window7_224",
+    "s_local": 0.0605,
+    "tau_sim": 0.1122,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> vit_base_patch16_224",
+    "s_local": 0.069,
+    "tau_sim": 0.1566,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0616,
+    "tau_sim": 0.1483,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> vit_large_patch16_224",
+    "s_local": 0.0546,
+    "tau_sim": 0.144,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1318,
+    "tau_sim": 0.4855,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> clip_vitb16",
+    "s_local": 0.0769,
+    "tau_sim": 0.2497,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> clip_vitb32",
+    "s_local": 0.0796,
+    "tau_sim": 0.2718,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> clip_vitl14",
+    "s_local": 0.0796,
+    "tau_sim": 0.1758,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> convnext_base",
+    "s_local": 0.0967,
+    "tau_sim": 0.1675,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> convnext_large",
+    "s_local": 0.0969,
+    "tau_sim": 0.182,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> dinov2_vitb14",
+    "s_local": 0.0911,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> dinov2_vitg14",
+    "s_local": 0.0816,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> dinov2_vitl14",
+    "s_local": 0.0823,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> dinov2_vits14",
+    "s_local": 0.0959,
+    "tau_sim": 0.1898,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> efficientnet_b0",
+    "s_local": 0.1009,
+    "tau_sim": 0.2188,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> mixer_b16_224",
+    "s_local": 0.0961,
+    "tau_sim": 0.1549,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> resnet101",
+    "s_local": 0.1,
+    "tau_sim": 0.1485,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> resnet50",
+    "s_local": 0.1005,
+    "tau_sim": 0.2603,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> swin_base_patch4_window7_224",
+    "s_local": 0.1002,
+    "tau_sim": 0.1305,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> vit_base_patch16_224",
+    "s_local": 0.1137,
+    "tau_sim": 0.2746,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0604,
+    "tau_sim": 0.1503,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> vit_large_patch16_224",
+    "s_local": 0.0945,
+    "tau_sim": 0.1986,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "beit_large_patch16_224 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1481,
+    "tau_sim": 0.4319,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitb16 <-> clip_vitb32",
+    "s_local": 0.3213,
+    "tau_sim": 0.8495,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> clip_vitl14",
+    "s_local": 0.337,
+    "tau_sim": 0.7689,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> convnext_base",
+    "s_local": 0.2752,
+    "tau_sim": 0.6092,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> convnext_large",
+    "s_local": 0.2799,
+    "tau_sim": 0.6249,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> dinov2_vitb14",
+    "s_local": 0.2759,
+    "tau_sim": 0.471,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> dinov2_vitg14",
+    "s_local": 0.2408,
+    "tau_sim": 0.4633,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitb16 <-> dinov2_vitl14",
+    "s_local": 0.2502,
+    "tau_sim": 0.4155,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitb16 <-> dinov2_vits14",
+    "s_local": 0.2803,
+    "tau_sim": 0.5254,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> efficientnet_b0",
+    "s_local": 0.2109,
+    "tau_sim": 0.5046,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> mixer_b16_224",
+    "s_local": 0.1791,
+    "tau_sim": 0.4315,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> resnet101",
+    "s_local": 0.2298,
+    "tau_sim": 0.5015,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> resnet50",
+    "s_local": 0.1948,
+    "tau_sim": 0.4921,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> swin_base_patch4_window7_224",
+    "s_local": 0.2781,
+    "tau_sim": 0.6125,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> vit_base_patch16_224",
+    "s_local": 0.2384,
+    "tau_sim": 0.552,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0271,
+    "tau_sim": 0.0854,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> vit_large_patch16_224",
+    "s_local": 0.2446,
+    "tau_sim": 0.5891,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb16 <-> vit_large_patch16_224.mae",
+    "s_local": 0.0982,
+    "tau_sim": 0.2744,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitb32 <-> clip_vitl14",
+    "s_local": 0.2831,
+    "tau_sim": 0.7221,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> convnext_base",
+    "s_local": 0.2378,
+    "tau_sim": 0.5985,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> convnext_large",
+    "s_local": 0.2376,
+    "tau_sim": 0.6099,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> dinov2_vitb14",
+    "s_local": 0.2333,
+    "tau_sim": 0.448,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> dinov2_vitg14",
+    "s_local": 0.2094,
+    "tau_sim": 0.4002,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitb32 <-> dinov2_vitl14",
+    "s_local": 0.2118,
+    "tau_sim": 0.3644,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitb32 <-> dinov2_vits14",
+    "s_local": 0.2478,
+    "tau_sim": 0.5151,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> efficientnet_b0",
+    "s_local": 0.2037,
+    "tau_sim": 0.5132,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> mixer_b16_224",
+    "s_local": 0.1727,
+    "tau_sim": 0.4523,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> resnet101",
+    "s_local": 0.2112,
+    "tau_sim": 0.4951,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> resnet50",
+    "s_local": 0.1933,
+    "tau_sim": 0.5022,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> swin_base_patch4_window7_224",
+    "s_local": 0.2422,
+    "tau_sim": 0.6013,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> vit_base_patch16_224",
+    "s_local": 0.2163,
+    "tau_sim": 0.5483,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0273,
+    "tau_sim": 0.0889,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> vit_large_patch16_224",
+    "s_local": 0.2147,
+    "tau_sim": 0.5664,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitb32 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1028,
+    "tau_sim": 0.2811,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitl14 <-> convnext_base",
+    "s_local": 0.3291,
+    "tau_sim": 0.5446,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> convnext_large",
+    "s_local": 0.3378,
+    "tau_sim": 0.5365,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> dinov2_vitb14",
+    "s_local": 0.343,
+    "tau_sim": 0.3475,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitl14 <-> dinov2_vitg14",
+    "s_local": 0.3156,
+    "tau_sim": 0.3932,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> dinov2_vitl14",
+    "s_local": 0.3235,
+    "tau_sim": 0.3393,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitl14 <-> dinov2_vits14",
+    "s_local": 0.3245,
+    "tau_sim": 0.534,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> efficientnet_b0",
+    "s_local": 0.2136,
+    "tau_sim": 0.3418,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> mixer_b16_224",
+    "s_local": 0.1795,
+    "tau_sim": 0.2594,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "clip_vitl14 <-> resnet101",
+    "s_local": 0.2386,
+    "tau_sim": 0.3393,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> resnet50",
+    "s_local": 0.1939,
+    "tau_sim": 0.3454,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> swin_base_patch4_window7_224",
+    "s_local": 0.3252,
+    "tau_sim": 0.5267,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> vit_base_patch16_224",
+    "s_local": 0.2668,
+    "tau_sim": 0.4607,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0269,
+    "tau_sim": 0.0765,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> vit_large_patch16_224",
+    "s_local": 0.3112,
+    "tau_sim": 0.5166,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "clip_vitl14 <-> vit_large_patch16_224.mae",
+    "s_local": 0.0971,
+    "tau_sim": 0.2462,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "convnext_base <-> convnext_large",
+    "s_local": 0.6279,
+    "tau_sim": 0.7833,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> dinov2_vitb14",
+    "s_local": 0.4807,
+    "tau_sim": 0.4528,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> dinov2_vitg14",
+    "s_local": 0.4416,
+    "tau_sim": 0.4151,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> dinov2_vitl14",
+    "s_local": 0.4529,
+    "tau_sim": 0.2542,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "convnext_base <-> dinov2_vits14",
+    "s_local": 0.4351,
+    "tau_sim": 0.6771,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> efficientnet_b0",
+    "s_local": 0.2909,
+    "tau_sim": 0.3783,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> mixer_b16_224",
+    "s_local": 0.2406,
+    "tau_sim": 0.3409,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> resnet101",
+    "s_local": 0.3491,
+    "tau_sim": 0.3976,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> resnet50",
+    "s_local": 0.2538,
+    "tau_sim": 0.3599,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> swin_base_patch4_window7_224",
+    "s_local": 0.5485,
+    "tau_sim": 0.6768,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> vit_base_patch16_224",
+    "s_local": 0.3943,
+    "tau_sim": 0.6634,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> vit_base_patch16_224.mae",
+    "s_local": 0.0262,
+    "tau_sim": 0.062,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "convnext_base <-> vit_large_patch16_224",
+    "s_local": 0.4684,
+    "tau_sim": 0.5715,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_base <-> vit_large_patch16_224.mae",
+    "s_local": 0.0981,
+    "tau_sim": 0.1903,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "convnext_large <-> dinov2_vitb14",
+    "s_local": 0.4821,
+    "tau_sim": 0.431,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> dinov2_vitg14",
+    "s_local": 0.4531,
+    "tau_sim": 0.2854,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> dinov2_vitl14",
+    "s_local": 0.4619,
+    "tau_sim": 0.2293,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "convnext_large <-> dinov2_vits14",
+    "s_local": 0.4281,
+    "tau_sim": 0.6542,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> efficientnet_b0",
+    "s_local": 0.2867,
+    "tau_sim": 0.3354,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> mixer_b16_224",
+    "s_local": 0.2353,
+    "tau_sim": 0.298,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> resnet101",
+    "s_local": 0.3422,
+    "tau_sim": 0.313,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> resnet50",
+    "s_local": 0.2535,
+    "tau_sim": 0.2777,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "convnext_large <-> swin_base_patch4_window7_224",
+    "s_local": 0.5516,
+    "tau_sim": 0.6574,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> vit_base_patch16_224",
+    "s_local": 0.3897,
+    "tau_sim": 0.6435,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> vit_base_patch16_224.mae",
+    "s_local": 0.0272,
+    "tau_sim": 0.0656,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "convnext_large <-> vit_large_patch16_224",
+    "s_local": 0.4812,
+    "tau_sim": 0.6269,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "convnext_large <-> vit_large_patch16_224.mae",
+    "s_local": 0.1002,
+    "tau_sim": 0.1988,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> dinov2_vitg14",
+    "s_local": 0.5435,
+    "tau_sim": 0.5035,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> dinov2_vitl14",
+    "s_local": 0.5773,
+    "tau_sim": 0.4542,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> dinov2_vits14",
+    "s_local": 0.5149,
+    "tau_sim": 0.7956,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> efficientnet_b0",
+    "s_local": 0.261,
+    "tau_sim": 0.0997,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> mixer_b16_224",
+    "s_local": 0.2055,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> resnet101",
+    "s_local": 0.2976,
+    "tau_sim": 0.079,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> resnet50",
+    "s_local": 0.2241,
+    "tau_sim": 0.0782,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> swin_base_patch4_window7_224",
+    "s_local": 0.4606,
+    "tau_sim": 0.4274,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> vit_base_patch16_224",
+    "s_local": 0.3451,
+    "tau_sim": 0.3408,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> vit_base_patch16_224.mae",
+    "s_local": 0.024,
+    "tau_sim": 0.0374,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> vit_large_patch16_224",
+    "s_local": 0.449,
+    "tau_sim": 0.3728,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitb14 <-> vit_large_patch16_224.mae",
+    "s_local": 0.0917,
+    "tau_sim": 0.1162,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> dinov2_vitl14",
+    "s_local": 0.7025,
+    "tau_sim": 0.5121,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> dinov2_vits14",
+    "s_local": 0.3967,
+    "tau_sim": 0.5847,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> efficientnet_b0",
+    "s_local": 0.2205,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> mixer_b16_224",
+    "s_local": 0.1806,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> resnet101",
+    "s_local": 0.2543,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> resnet50",
+    "s_local": 0.1922,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> swin_base_patch4_window7_224",
+    "s_local": 0.4213,
+    "tau_sim": 0.3426,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> vit_base_patch16_224",
+    "s_local": 0.3118,
+    "tau_sim": 0.2985,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0226,
+    "tau_sim": 0.033,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> vit_large_patch16_224",
+    "s_local": 0.4475,
+    "tau_sim": 0.427,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitg14 <-> vit_large_patch16_224.mae",
+    "s_local": 0.08,
+    "tau_sim": 0.0962,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> dinov2_vits14",
+    "s_local": 0.4178,
+    "tau_sim": 0.5584,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> efficientnet_b0",
+    "s_local": 0.2276,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> mixer_b16_224",
+    "s_local": 0.1844,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> resnet101",
+    "s_local": 0.2587,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> resnet50",
+    "s_local": 0.1955,
+    "tau_sim": 0.0,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> swin_base_patch4_window7_224",
+    "s_local": 0.4308,
+    "tau_sim": 0.2117,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> vit_base_patch16_224",
+    "s_local": 0.3168,
+    "tau_sim": 0.2311,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0209,
+    "tau_sim": 0.029,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> vit_large_patch16_224",
+    "s_local": 0.4578,
+    "tau_sim": 0.2366,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vitl14 <-> vit_large_patch16_224.mae",
+    "s_local": 0.0817,
+    "tau_sim": 0.0418,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "dinov2_vits14 <-> efficientnet_b0",
+    "s_local": 0.2922,
+    "tau_sim": 0.4828,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> mixer_b16_224",
+    "s_local": 0.231,
+    "tau_sim": 0.3362,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> resnet101",
+    "s_local": 0.3192,
+    "tau_sim": 0.4479,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> resnet50",
+    "s_local": 0.2558,
+    "tau_sim": 0.4238,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> swin_base_patch4_window7_224",
+    "s_local": 0.4268,
+    "tau_sim": 0.6596,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> vit_base_patch16_224",
+    "s_local": 0.3423,
+    "tau_sim": 0.5752,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> vit_base_patch16_224.mae",
+    "s_local": 0.028,
+    "tau_sim": 0.0608,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> vit_large_patch16_224",
+    "s_local": 0.3783,
+    "tau_sim": 0.5382,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "dinov2_vits14 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1077,
+    "tau_sim": 0.2289,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "efficientnet_b0 <-> mixer_b16_224",
+    "s_local": 0.2585,
+    "tau_sim": 0.3574,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> resnet101",
+    "s_local": 0.3428,
+    "tau_sim": 0.3867,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> resnet50",
+    "s_local": 0.3362,
+    "tau_sim": 0.4717,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> swin_base_patch4_window7_224",
+    "s_local": 0.2964,
+    "tau_sim": 0.322,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> vit_base_patch16_224",
+    "s_local": 0.2767,
+    "tau_sim": 0.4524,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> vit_base_patch16_224.mae",
+    "s_local": 0.034,
+    "tau_sim": 0.1019,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> vit_large_patch16_224",
+    "s_local": 0.2421,
+    "tau_sim": 0.32,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "efficientnet_b0 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1241,
+    "tau_sim": 0.2589,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "mixer_b16_224 <-> resnet101",
+    "s_local": 0.2668,
+    "tau_sim": 0.305,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "mixer_b16_224 <-> resnet50",
+    "s_local": 0.2574,
+    "tau_sim": 0.3892,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "mixer_b16_224 <-> swin_base_patch4_window7_224",
+    "s_local": 0.2441,
+    "tau_sim": 0.3072,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_base_patch16_224",
+    "s_local": 0.2656,
+    "tau_sim": 0.4482,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0322,
+    "tau_sim": 0.0807,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_large_patch16_224",
+    "s_local": 0.2201,
+    "tau_sim": 0.3157,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1096,
+    "tau_sim": 0.2116,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "resnet101 <-> resnet50",
+    "s_local": 0.3647,
+    "tau_sim": 0.4019,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet101 <-> swin_base_patch4_window7_224",
+    "s_local": 0.3433,
+    "tau_sim": 0.3294,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet101 <-> vit_base_patch16_224",
+    "s_local": 0.3143,
+    "tau_sim": 0.4577,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet101 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0353,
+    "tau_sim": 0.0877,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "resnet101 <-> vit_large_patch16_224",
+    "s_local": 0.2835,
+    "tau_sim": 0.3196,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet101 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1205,
+    "tau_sim": 0.2559,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "resnet50 <-> swin_base_patch4_window7_224",
+    "s_local": 0.2598,
+    "tau_sim": 0.3109,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet50 <-> vit_base_patch16_224",
+    "s_local": 0.2448,
+    "tau_sim": 0.4342,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet50 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0414,
+    "tau_sim": 0.1105,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "resnet50 <-> vit_large_patch16_224",
+    "s_local": 0.2211,
+    "tau_sim": 0.3226,
+    "regime": "Local-Only",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "resnet50 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1374,
+    "tau_sim": 0.3147,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "swin_base_patch4_window7_224 <-> vit_base_patch16_224",
+    "s_local": 0.3976,
+    "tau_sim": 0.6457,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "swin_base_patch4_window7_224 <-> vit_base_patch16_224.mae",
+    "s_local": 0.028,
+    "tau_sim": 0.0671,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "swin_base_patch4_window7_224 <-> vit_large_patch16_224",
+    "s_local": 0.4591,
+    "tau_sim": 0.5318,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "swin_base_patch4_window7_224 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1087,
+    "tau_sim": 0.1893,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "vit_base_patch16_224 <-> vit_base_patch16_224.mae",
+    "s_local": 0.0283,
+    "tau_sim": 0.0765,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "vit_base_patch16_224 <-> vit_large_patch16_224",
+    "s_local": 0.3616,
+    "tau_sim": 0.5889,
+    "regime": "Convergent",
+    "regime_full": "Convergent"
+   },
+   {
+    "pair": "vit_base_patch16_224 <-> vit_large_patch16_224.mae",
+    "s_local": 0.1069,
+    "tau_sim": 0.249,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "vit_base_patch16_224.mae <-> vit_large_patch16_224",
+    "s_local": 0.0275,
+    "tau_sim": 0.0836,
+    "regime": "Divergent",
+    "regime_full": "Divergent"
+   },
+   {
+    "pair": "vit_base_patch16_224.mae <-> vit_large_patch16_224.mae",
+    "s_local": 0.145,
+    "tau_sim": 0.3654,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   },
+   {
+    "pair": "vit_large_patch16_224 <-> vit_large_patch16_224.mae",
+    "s_local": 0.0965,
+    "tau_sim": 0.2305,
+    "regime": "Local-Only",
+    "regime_full": "Local-Only"
+   }
+  ]
+ },
+ "k_sweep": {
+  "n": 15,
+  "stable": 14,
+  "k_values": [
+   3,
+   5,
+   10,
+   20,
+   50,
+   100
+  ],
+  "pairs": [
+   {
+    "pair": "clip_vitb16 <-> clip_vitl14",
+    "tau_sim": 0.7934,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "clip_vitb16 <-> clip_vitb32",
+    "tau_sim": 0.844,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "resnet101 <-> resnet50",
+    "tau_sim": 0.5832,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "dinov2_vitb14 <-> dinov2_vitl14",
+    "tau_sim": 0.716,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "dinov2_vitg14 <-> dinov2_vits14",
+    "tau_sim": 0.6997,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "vit_base_patch16_224 <-> vit_large_patch16_224",
+    "tau_sim": 0.6954,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "convnext_base <-> convnext_large",
+    "tau_sim": 0.8649,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "beit_base_patch16_224 <-> beit_large_patch16_224",
+    "tau_sim": 0.6703,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "clip_vitb16 <-> dinov2_vitb14",
+    "tau_sim": 0.5303,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "vit_base_patch16_224 <-> vit_base_patch16_224.mae",
+    "tau_sim": 0.0826,
+    "labels": {
+     "3": "Divergent",
+     "5": "Divergent",
+     "10": "Divergent",
+     "20": "Divergent",
+     "50": "Divergent",
+     "100": "Local-Only"
+    }
+   },
+   {
+    "pair": "dinov2_vitb14 <-> resnet50",
+    "tau_sim": 0.365,
+    "labels": {
+     "3": "Local-Only",
+     "5": "Local-Only",
+     "10": "Local-Only",
+     "20": "Local-Only",
+     "50": "Local-Only",
+     "100": "Local-Only"
+    }
+   },
+   {
+    "pair": "clip_vitl14 <-> dinov2_vitl14",
+    "tau_sim": 0.4491,
+    "labels": {
+     "3": "Local-Only",
+     "5": "Local-Only",
+     "10": "Local-Only",
+     "20": "Local-Only",
+     "50": "Local-Only",
+     "100": "Local-Only"
+    }
+   },
+   {
+    "pair": "convnext_base <-> resnet101",
+    "tau_sim": 0.6427,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "mixer_b16_224 <-> vit_base_patch16_224",
+    "tau_sim": 0.6312,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   },
+   {
+    "pair": "efficientnet_b0 <-> resnet50",
+    "tau_sim": 0.6272,
+    "labels": {
+     "3": "Convergent",
+     "5": "Convergent",
+     "10": "Convergent",
+     "20": "Convergent",
+     "50": "Convergent",
+     "100": "Convergent"
+    }
+   }
+  ]
+ },
+ "bitrate_proxies": {
+  "effective_rank": {
+   "agree_with_effective_rank": 190,
+   "counts": {
+    "Convergent": 96,
+    "Divergent": 22,
+    "Local-Only": 72
+   }
+  },
+  "participation_ratio": {
+   "agree_with_effective_rank": 190,
+   "counts": {
+    "Convergent": 96,
+    "Divergent": 22,
+    "Local-Only": 72
+   }
+  },
+  "gini_spectrum": {
+   "agree_with_effective_rank": 0,
+   "counts": {
+    "Collapsed": 190
+   }
+  },
+  "spectral_entropy": {
+   "agree_with_effective_rank": 189,
+   "counts": {
+    "Convergent": 96,
+    "Divergent": 22,
+    "Local-Only": 71,
+    "Collapsed": 1
+   }
+  }
+ },
+ "thresholds": {
+  "s=0.03,tau=0.4": {
+   "Convergent": 0.595,
+   "Divergent": 0.068,
+   "Local-Only": 0.337
+  },
+  "s=0.03,tau=0.5": {
+   "Convergent": 0.505,
+   "Divergent": 0.068,
+   "Local-Only": 0.426
+  },
+  "s=0.03,tau=0.6": {
+   "Convergent": 0.289,
+   "Divergent": 0.068,
+   "Local-Only": 0.642
+  },
+  "s=0.05,tau=0.4": {
+   "Convergent": 0.595,
+   "Divergent": 0.116,
+   "Local-Only": 0.289
+  },
+  "s=0.05,tau=0.5": {
+   "Convergent": 0.505,
+   "Divergent": 0.116,
+   "Local-Only": 0.379
+  },
+  "s=0.05,tau=0.6": {
+   "Convergent": 0.289,
+   "Divergent": 0.116,
+   "Local-Only": 0.595
+  },
+  "s=0.07,tau=0.4": {
+   "Convergent": 0.595,
+   "Divergent": 0.184,
+   "Local-Only": 0.221
+  },
+  "s=0.07,tau=0.5": {
+   "Convergent": 0.505,
+   "Divergent": 0.184,
+   "Local-Only": 0.311
+  },
+  "s=0.07,tau=0.6": {
+   "Convergent": 0.289,
+   "Divergent": 0.184,
+   "Local-Only": 0.526
+  }
+ },
+ "scorer": {
+  "spearman_weighted_uniform": 0.946,
+  "same_side_of_0.5": 149,
+  "n": 190,
+  "ridge_alpha_counts": {
+   "0.1": 116,
+   "1.0": 244,
+   "0.01": 19,
+   "0.001": 1
+  }
+ }
+}

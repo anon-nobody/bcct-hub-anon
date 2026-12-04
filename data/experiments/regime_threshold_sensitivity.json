@@ -1,0 +1,58 @@
+{
+ "n_pairs": 190,
+ "grid": {
+  "s=0.03,tau=0.4": {
+   "Convergent": 0.095,
+   "Divergent": 0.068,
+   "Local-Only": 0.837
+  },
+  "s=0.03,tau=0.5": {
+   "Convergent": 0.068,
+   "Divergent": 0.068,
+   "Local-Only": 0.863
+  },
+  "s=0.03,tau=0.6": {
+   "Convergent": 0.026,
+   "Divergent": 0.068,
+   "Local-Only": 0.905
+  },
+  "s=0.05,tau=0.4": {
+   "Convergent": 0.095,
+   "Divergent": 0.116,
+   "Local-Only": 0.789
+  },
+  "s=0.05,tau=0.5": {
+   "Convergent": 0.068,
+   "Divergent": 0.116,
+   "Local-Only": 0.816
+  },
+  "s=0.05,tau=0.6": {
+   "Convergent": 0.026,
+   "Divergent": 0.116,
+   "Local-Only": 0.858
+  },
+  "s=0.07,tau=0.4": {
+   "Convergent": 0.095,
+   "Divergent": 0.184,
+   "Local-Only": 0.721
+  },
+  "s=0.07,tau=0.5": {
+   "Convergent": 0.068,
+   "Divergent": 0.184,
+   "Local-Only": 0.747
+  },
+  "s=0.07,tau=0.6": {
+   "Convergent": 0.026,
+   "Divergent": 0.184,
+   "Local-Only": 0.789
+  }
+ },
+ "local_only_range": [
+  0.721,
+  0.905
+ ],
+ "convergent_range": [
+  0.026,
+  0.095
+ ]
+}

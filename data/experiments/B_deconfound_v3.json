@@ -1,0 +1,76 @@
+{
+  "note": "deconfounding on existing atlas; family~objective confound + supervised bucket",
+  "same_family_vs_same_obj_corr": 0.689,
+  "same_family_vs_same_arch_corr": -0.064,
+  "supervised_vs_mae_same_architecture": {
+    "vit_base_patch16_224": {
+      "mean_tau_supervised": 0.5839,
+      "mean_tau_mae": 0.0994,
+      "n_anchors": 18,
+      "bitrate_supervised": 7.77,
+      "bitrate_mae": 1.649
+    },
+    "vit_large_patch16_224": {
+      "mean_tau_supervised": 0.5334,
+      "mean_tau_mae": 0.2872,
+      "n_anchors": 18,
+      "bitrate_supervised": 7.661,
+      "bitrate_mae": 4.898
+    }
+  },
+  "ols_tau": {
+    "same_family": {
+      "r2": 0.2651,
+      "coef": {
+        "intercept": 0.3957,
+        "same_family": 0.2664
+      }
+    },
+    "same_obj": {
+      "r2": 0.0418,
+      "coef": {
+        "intercept": 0.4188,
+        "same_obj": 0.0895
+      }
+    },
+    "same_arch": {
+      "r2": 0.0313,
+      "coef": {
+        "intercept": 0.4819,
+        "same_arch": -0.0749
+      }
+    },
+    "same_obj+dbr": {
+      "r2": 0.605,
+      "coef": {
+        "intercept": 0.5821,
+        "same_obj": 0.0556,
+        "dbr": -0.0901
+      }
+    },
+    "same_obj+same_arch+dbr": {
+      "r2": 0.6081,
+      "coef": {
+        "intercept": 0.5887,
+        "same_obj": 0.0594,
+        "same_arch": -0.0242,
+        "dbr": -0.0888
+      }
+    },
+    "same_family+same_obj+same_arch+dbr": {
+      "r2": 0.6719,
+      "coef": {
+        "intercept": 0.5621,
+        "same_family": 0.196,
+        "same_obj": -0.0528,
+        "same_arch": -0.0073,
+        "dbr": -0.0776
+      }
+    }
+  },
+  "lofo_auc_tau_ge_0p5": {
+    "same_obj+dbr": 0.823,
+    "same_arch+same_obj+dbr": 0.801,
+    "same_family+dbr": 0.839
+  }
+}
